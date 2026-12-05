@@ -1,0 +1,1010 @@
+{
+  "1": {
+    "id": 1,
+    "name": "Trek Marlin 7 Gen 3",
+    "price": 8450000,
+    "stock": 10
+  },
+  "2": {
+    "id": 2,
+    "name": "Trek X-Caliber 8",
+    "price": 11900000,
+    "stock": 17
+  },
+  "3": {
+    "id": 3,
+    "name": "Specialized Rockhopper Comp 29",
+    "price": 9200000,
+    "stock": 5
+  },
+  "4": {
+    "id": 4,
+    "name": "Specialized Chisel Hardtail",
+    "price": 14800000,
+    "stock": 12
+  },
+  "5": {
+    "id": 5,
+    "name": "Giant Talon 1",
+    "price": 7950000,
+    "stock": 19
+  },
+  "6": {
+    "id": 6,
+    "name": "Giant Fathom 29 2",
+    "price": 13400000,
+    "stock": 7
+  },
+  "7": {
+    "id": 7,
+    "name": "Scott Aspect 940",
+    "price": 8100000,
+    "stock": 14
+  },
+  "8": {
+    "id": 8,
+    "name": "Scott Scale 965",
+    "price": 13900000,
+    "stock": 21
+  },
+  "9": {
+    "id": 9,
+    "name": "Cannondale Trail SL 4",
+    "price": 9600000,
+    "stock": 9
+  },
+  "10": {
+    "id": 10,
+    "name": "Merida Big.Nine 300",
+    "price": 8850000,
+    "stock": 16
+  },
+  "11": {
+    "id": 11,
+    "name": "Cube Attention SLX",
+    "price": 11200000,
+    "stock": 4
+  },
+  "12": {
+    "id": 12,
+    "name": "Bianchi Magma 9.1",
+    "price": 8600000,
+    "stock": 11
+  },
+  "13": {
+    "id": 13,
+    "name": "Trek Fuel EX 8 Gen 6",
+    "price": 29500000,
+    "stock": 18
+  },
+  "14": {
+    "id": 14,
+    "name": "Specialized Stumpjumper Alloy",
+    "price": 26800000,
+    "stock": 6
+  },
+  "15": {
+    "id": 15,
+    "name": "Trek Domane AL 3 Disc",
+    "price": 12500000,
+    "stock": 13
+  },
+  "16": {
+    "id": 16,
+    "name": "Trek Emonda ALR 5",
+    "price": 19800000,
+    "stock": 20
+  },
+  "17": {
+    "id": 17,
+    "name": "Specialized Allez Sport",
+    "price": 14200000,
+    "stock": 8
+  },
+  "18": {
+    "id": 18,
+    "name": "Specialized Tarmac SL7 Comp",
+    "price": 34500000,
+    "stock": 15
+  },
+  "19": {
+    "id": 19,
+    "name": "Giant Contend AR 3",
+    "price": 11800000,
+    "stock": 3
+  },
+  "20": {
+    "id": 20,
+    "name": "Giant TCR Advanced 2",
+    "price": 24900000,
+    "stock": 10
+  },
+  "21": {
+    "id": 21,
+    "name": "Scott Speedster 30",
+    "price": 12900000,
+    "stock": 17
+  },
+  "22": {
+    "id": 22,
+    "name": "Scott Addict 40",
+    "price": 23500000,
+    "stock": 5
+  },
+  "23": {
+    "id": 23,
+    "name": "Cannondale CAAD Optimo 1",
+    "price": 13600000,
+    "stock": 12
+  },
+  "24": {
+    "id": 24,
+    "name": "Merida Scultura 400",
+    "price": 16400000,
+    "stock": 19
+  },
+  "25": {
+    "id": 25,
+    "name": "Cube Attain Race",
+    "price": 13200000,
+    "stock": 7
+  },
+  "26": {
+    "id": 26,
+    "name": "Bianchi Via Nirone 7",
+    "price": 14500000,
+    "stock": 14
+  },
+  "27": {
+    "id": 27,
+    "name": "Bianchi Sprint Disc 105",
+    "price": 26200000,
+    "stock": 21
+  },
+  "28": {
+    "id": 28,
+    "name": "Cannondale SuperSix EVO 4",
+    "price": 31000000,
+    "stock": 9
+  },
+  "29": {
+    "id": 29,
+    "name": "Mongoose Legion L100",
+    "price": 4800000,
+    "stock": 16
+  },
+  "30": {
+    "id": 30,
+    "name": "Mongoose Legion L60",
+    "price": 3900000,
+    "stock": 4
+  },
+  "31": {
+    "id": 31,
+    "name": "GT Performer 20",
+    "price": 4600000,
+    "stock": 11
+  },
+  "32": {
+    "id": 32,
+    "name": "GT Slammer BMX",
+    "price": 3750000,
+    "stock": 18
+  },
+  "33": {
+    "id": 33,
+    "name": "Haro Downtown 20.5",
+    "price": 4400000,
+    "stock": 6
+  },
+  "34": {
+    "id": 34,
+    "name": "Haro Leucadia DLX",
+    "price": 4950000,
+    "stock": 13
+  },
+  "35": {
+    "id": 35,
+    "name": "Kink Whip 2026",
+    "price": 6200000,
+    "stock": 20
+  },
+  "36": {
+    "id": 36,
+    "name": "Kink Gap FC",
+    "price": 5600000,
+    "stock": 8
+  },
+  "37": {
+    "id": 37,
+    "name": "Sunday Primer 20.5",
+    "price": 5300000,
+    "stock": 15
+  },
+  "38": {
+    "id": 38,
+    "name": "Sunday Scout Gloss Black",
+    "price": 6400000,
+    "stock": 3
+  },
+  "39": {
+    "id": 39,
+    "name": "WeThePeople Justice 20.75",
+    "price": 7100000,
+    "stock": 10
+  },
+  "40": {
+    "id": 40,
+    "name": "WeThePeople Reason FC",
+    "price": 7800000,
+    "stock": 17
+  },
+  "41": {
+    "id": 41,
+    "name": "Cult Gateway BMX",
+    "price": 5900000,
+    "stock": 5
+  },
+  "42": {
+    "id": 42,
+    "name": "Subrosa Tiro XL",
+    "price": 5100000,
+    "stock": 12
+  },
+  "43": {
+    "id": 43,
+    "name": "Trek Verve+ 2 Lowstep",
+    "price": 24500000,
+    "stock": 19
+  },
+  "44": {
+    "id": 44,
+    "name": "Trek Rail 7 Gen 3 E-MTB",
+    "price": 46000000,
+    "stock": 7
+  },
+  "45": {
+    "id": 45,
+    "name": "Specialized Turbo Vado 4.0",
+    "price": 33000000,
+    "stock": 14
+  },
+  "46": {
+    "id": 46,
+    "name": "Specialized Turbo Levo Alloy",
+    "price": 48500000,
+    "stock": 21
+  },
+  "47": {
+    "id": 47,
+    "name": "Giant Explore E+ 2",
+    "price": 26800000,
+    "stock": 9
+  },
+  "48": {
+    "id": 48,
+    "name": "Giant Talon E+ 29",
+    "price": 22900000,
+    "stock": 16
+  },
+  "49": {
+    "id": 49,
+    "name": "Scott Sub Cross eRIDE 20",
+    "price": 27500000,
+    "stock": 4
+  },
+  "50": {
+    "id": 50,
+    "name": "Cube Reaction Hybrid Pro 625",
+    "price": 29800000,
+    "stock": 11
+  },
+  "51": {
+    "id": 51,
+    "name": "Cube Touring Hybrid ONE 500",
+    "price": 25400000,
+    "stock": 18
+  },
+  "52": {
+    "id": 52,
+    "name": "Merida eBIG.NINE 400",
+    "price": 28900000,
+    "stock": 6
+  },
+  "53": {
+    "id": 53,
+    "name": "Cannondale Adventure Neo 4",
+    "price": 23800000,
+    "stock": 13
+  },
+  "54": {
+    "id": 54,
+    "name": "Xiaomi Himo Z20 Pro E-Bike",
+    "price": 8900000,
+    "stock": 20
+  },
+  "55": {
+    "id": 55,
+    "name": "ENGWE EP-2 Pro 750W",
+    "price": 11500000,
+    "stock": 8
+  },
+  "56": {
+    "id": 56,
+    "name": "Bianchi T-Tronik Sport 9.1",
+    "price": 27200000,
+    "stock": 15
+  },
+  "57": {
+    "id": 57,
+    "name": "Trek District 2 Equipped",
+    "price": 7600000,
+    "stock": 3
+  },
+  "58": {
+    "id": 58,
+    "name": "Trek Verve 1 Disc Lowstep",
+    "price": 6900000,
+    "stock": 10
+  },
+  "59": {
+    "id": 59,
+    "name": "Giant Escape 3 City",
+    "price": 6400000,
+    "stock": 17
+  },
+  "60": {
+    "id": 60,
+    "name": "Giant Cypress 2 Step-Through",
+    "price": 6800000,
+    "stock": 5
+  },
+  "61": {
+    "id": 61,
+    "name": "Specialized Roll 2.0 Low Entry",
+    "price": 7400000,
+    "stock": 12
+  },
+  "62": {
+    "id": 62,
+    "name": "Scott Sub Comfort 20",
+    "price": 7200000,
+    "stock": 19
+  },
+  "63": {
+    "id": 63,
+    "name": "Merida Crossway Urban 40",
+    "price": 7900000,
+    "stock": 7
+  },
+  "64": {
+    "id": 64,
+    "name": "Cube Ella Cruise Hybrid",
+    "price": 8300000,
+    "stock": 14
+  },
+  "65": {
+    "id": 65,
+    "name": "Bianchi Spillo Rubino Deluxe",
+    "price": 7100000,
+    "stock": 21
+  },
+  "66": {
+    "id": 66,
+    "name": "Cannondale Treadwell 3",
+    "price": 7850000,
+    "stock": 9
+  },
+  "67": {
+    "id": 67,
+    "name": "Schwinn Wayfarer Retro Urban",
+    "price": 5200000,
+    "stock": 16
+  },
+  "68": {
+    "id": 68,
+    "name": "Electra Townie 7D EQ",
+    "price": 6700000,
+    "stock": 4
+  },
+  "69": {
+    "id": 69,
+    "name": "Giant Momentum iNeed Street",
+    "price": 6100000,
+    "stock": 11
+  },
+  "70": {
+    "id": 70,
+    "name": "Cube Hyde Pro Urban",
+    "price": 10400000,
+    "stock": 18
+  },
+  "71": {
+    "id": 71,
+    "name": "Trek Precaliber 16",
+    "price": 3400000,
+    "stock": 6
+  },
+  "72": {
+    "id": 72,
+    "name": "Trek Precaliber 20 7-Speed",
+    "price": 4300000,
+    "stock": 13
+  },
+  "73": {
+    "id": 73,
+    "name": "Trek Precaliber 24 8-Speed",
+    "price": 4950000,
+    "stock": 20
+  },
+  "74": {
+    "id": 74,
+    "name": "Specialized Riprock Coaster 16",
+    "price": 3600000,
+    "stock": 8
+  },
+  "75": {
+    "id": 75,
+    "name": "Specialized Jett 20 Single Speed",
+    "price": 4500000,
+    "stock": 15
+  },
+  "76": {
+    "id": 76,
+    "name": "Giant Animator 16",
+    "price": 3100000,
+    "stock": 3
+  },
+  "77": {
+    "id": 77,
+    "name": "Giant ARX 24 Lightweight",
+    "price": 5200000,
+    "stock": 10
+  },
+  "78": {
+    "id": 78,
+    "name": "Scott Roxter 20",
+    "price": 4600000,
+    "stock": 17
+  },
+  "79": {
+    "id": 79,
+    "name": "Scott Scale 24 Disc",
+    "price": 5600000,
+    "stock": 5
+  },
+  "80": {
+    "id": 80,
+    "name": "Cube Cubie 160 RT",
+    "price": 3550000,
+    "stock": 12
+  },
+  "81": {
+    "id": 81,
+    "name": "Cube Acid 240 Disc",
+    "price": 5400000,
+    "stock": 19
+  },
+  "82": {
+    "id": 82,
+    "name": "Merida Matts J.20+",
+    "price": 4750000,
+    "stock": 7
+  },
+  "83": {
+    "id": 83,
+    "name": "Cannondale Kids Trail 20",
+    "price": 4450000,
+    "stock": 14
+  },
+  "84": {
+    "id": 84,
+    "name": "RoyalBaby Freestyle 18 Kids",
+    "price": 2450000,
+    "stock": 21
+  },
+  "85": {
+    "id": 85,
+    "name": "Dahon Mariner D8",
+    "price": 8900000,
+    "stock": 9
+  },
+  "86": {
+    "id": 86,
+    "name": "Dahon Vybe D7",
+    "price": 6400000,
+    "stock": 16
+  },
+  "87": {
+    "id": 87,
+    "name": "Dahon Hit D6 Urban",
+    "price": 5800000,
+    "stock": 4
+  },
+  "88": {
+    "id": 88,
+    "name": "Tern Link D8",
+    "price": 9400000,
+    "stock": 11
+  },
+  "89": {
+    "id": 89,
+    "name": "Tern Verge N8",
+    "price": 11800000,
+    "stock": 18
+  },
+  "90": {
+    "id": 90,
+    "name": "Tern Node D8 24-inch",
+    "price": 10200000,
+    "stock": 6
+  },
+  "91": {
+    "id": 91,
+    "name": "Brompton C Line Explore 6-Speed",
+    "price": 21500000,
+    "stock": 13
+  },
+  "92": {
+    "id": 92,
+    "name": "Brompton A Line 3-Speed",
+    "price": 16900000,
+    "stock": 20
+  },
+  "93": {
+    "id": 93,
+    "name": "Giant Expressway 2",
+    "price": 6200000,
+    "stock": 8
+  },
+  "94": {
+    "id": 94,
+    "name": "Montague Paratrooper Pro 26",
+    "price": 12400000,
+    "stock": 15
+  },
+  "95": {
+    "id": 95,
+    "name": "Montague Boston Single Speed",
+    "price": 9800000,
+    "stock": 3
+  },
+  "96": {
+    "id": 96,
+    "name": "Btwin Tilt 500 Folding",
+    "price": 4900000,
+    "stock": 10
+  },
+  "97": {
+    "id": 97,
+    "name": "Schwinn Loop 20 Folding",
+    "price": 4600000,
+    "stock": 17
+  },
+  "98": {
+    "id": 98,
+    "name": "Dahon K3 Plus UltraLight",
+    "price": 9600000,
+    "stock": 5
+  },
+  "99": {
+    "id": 99,
+    "name": "Trek FX 2 Disc",
+    "price": 8200000,
+    "stock": 12
+  },
+  "100": {
+    "id": 100,
+    "name": "Trek FX 3 Disc",
+    "price": 10400000,
+    "stock": 19
+  },
+  "101": {
+    "id": 101,
+    "name": "Trek Dual Sport 3 Gen 5",
+    "price": 10800000,
+    "stock": 7
+  },
+  "102": {
+    "id": 102,
+    "name": "Specialized Sirrus 2.0",
+    "price": 8100000,
+    "stock": 14
+  },
+  "103": {
+    "id": 103,
+    "name": "Specialized Sirrus X 3.0",
+    "price": 10600000,
+    "stock": 21
+  },
+  "104": {
+    "id": 104,
+    "name": "Giant Escape 1 Disc",
+    "price": 9200000,
+    "stock": 9
+  },
+  "105": {
+    "id": 105,
+    "name": "Giant Roam 2 Disc",
+    "price": 8700000,
+    "stock": 16
+  },
+  "106": {
+    "id": 106,
+    "name": "Cannondale Quick 4",
+    "price": 8900000,
+    "stock": 4
+  },
+  "107": {
+    "id": 107,
+    "name": "Cannondale Bad Boy 3",
+    "price": 11200000,
+    "stock": 11
+  },
+  "108": {
+    "id": 108,
+    "name": "Scott Sub Cross 30",
+    "price": 8600000,
+    "stock": 18
+  },
+  "109": {
+    "id": 109,
+    "name": "Merida Speeder 200",
+    "price": 9800000,
+    "stock": 6
+  },
+  "110": {
+    "id": 110,
+    "name": "Cube Nature Pro",
+    "price": 9500000,
+    "stock": 13
+  },
+  "111": {
+    "id": 111,
+    "name": "Cube SL Road Pro",
+    "price": 11500000,
+    "stock": 20
+  },
+  "112": {
+    "id": 112,
+    "name": "Bianchi C-Sport 2 Disc",
+    "price": 9300000,
+    "stock": 8
+  },
+  "113": {
+    "id": 113,
+    "name": "Trek Checkpoint ALR 5",
+    "price": 22400000,
+    "stock": 15
+  },
+  "114": {
+    "id": 114,
+    "name": "Trek Checkpoint SL 5",
+    "price": 32800000,
+    "stock": 3
+  },
+  "115": {
+    "id": 115,
+    "name": "Specialized Diverge E5 Elite",
+    "price": 19500000,
+    "stock": 10
+  },
+  "116": {
+    "id": 116,
+    "name": "Specialized Diverge Comp Carbon",
+    "price": 36900000,
+    "stock": 17
+  },
+  "117": {
+    "id": 117,
+    "name": "Giant Revolt 2",
+    "price": 14800000,
+    "stock": 5
+  },
+  "118": {
+    "id": 118,
+    "name": "Giant Revolt Advanced 2",
+    "price": 26500000,
+    "stock": 12
+  },
+  "119": {
+    "id": 119,
+    "name": "Cannondale Topstone 3",
+    "price": 15600000,
+    "stock": 19
+  },
+  "120": {
+    "id": 120,
+    "name": "Cannondale Topstone Carbon 4",
+    "price": 28900000,
+    "stock": 7
+  },
+  "121": {
+    "id": 121,
+    "name": "Scott Speedster Gravel 30",
+    "price": 17800000,
+    "stock": 14
+  },
+  "122": {
+    "id": 122,
+    "name": "Merida Silex 400",
+    "price": 18400000,
+    "stock": 21
+  },
+  "123": {
+    "id": 123,
+    "name": "Cube Nuroad Pro",
+    "price": 14900000,
+    "stock": 9
+  },
+  "124": {
+    "id": 124,
+    "name": "Cube Nuroad C:62 Pro",
+    "price": 25800000,
+    "stock": 16
+  },
+  "125": {
+    "id": 125,
+    "name": "Bianchi Impulso Allroad GRX600",
+    "price": 23200000,
+    "stock": 4
+  },
+  "126": {
+    "id": 126,
+    "name": "Canyon Grizl 7 AL",
+    "price": 21000000,
+    "stock": 11
+  },
+  "127": {
+    "id": 127,
+    "name": "Trek Madone SLR 9 Gen 7",
+    "price": 68000000,
+    "stock": 18
+  },
+  "128": {
+    "id": 128,
+    "name": "Trek Emonda SLR 7",
+    "price": 54000000,
+    "stock": 6
+  },
+  "129": {
+    "id": 129,
+    "name": "Specialized S-Works Tarmac SL8",
+    "price": 74500000,
+    "stock": 13
+  },
+  "130": {
+    "id": 130,
+    "name": "Specialized S-Works Shiv TT Disc",
+    "price": 79000000,
+    "stock": 20
+  },
+  "131": {
+    "id": 131,
+    "name": "Giant Propel Advanced SL 0",
+    "price": 65000000,
+    "stock": 8
+  },
+  "132": {
+    "id": 132,
+    "name": "Scott Foil RC Pro",
+    "price": 63500000,
+    "stock": 15
+  },
+  "133": {
+    "id": 133,
+    "name": "Cannondale SuperSix EVO LAB71",
+    "price": 72000000,
+    "stock": 3
+  },
+  "134": {
+    "id": 134,
+    "name": "Bianchi Oltre RC Dura-Ace",
+    "price": 71000000,
+    "stock": 10
+  },
+  "135": {
+    "id": 135,
+    "name": "Bianchi Specialissima Pro",
+    "price": 56000000,
+    "stock": 17
+  },
+  "136": {
+    "id": 136,
+    "name": "Merida Reacto Team",
+    "price": 58500000,
+    "stock": 5
+  },
+  "137": {
+    "id": 137,
+    "name": "Cube Litening AIR C:68X SLT",
+    "price": 55000000,
+    "stock": 12
+  },
+  "138": {
+    "id": 138,
+    "name": "Pinarello Dogma F Dura-Ace",
+    "price": 78000000,
+    "stock": 19
+  },
+  "139": {
+    "id": 139,
+    "name": "Cervélo S5 Ultegra Di2",
+    "price": 61000000,
+    "stock": 7
+  },
+  "140": {
+    "id": 140,
+    "name": "BMC Teammachine SLR01 One",
+    "price": 64000000,
+    "stock": 14
+  },
+  "141": {
+    "id": 141,
+    "name": "Trek Farley 5",
+    "price": 16800000,
+    "stock": 21
+  },
+  "142": {
+    "id": 142,
+    "name": "Trek Farley 7",
+    "price": 21500000,
+    "stock": 9
+  },
+  "143": {
+    "id": 143,
+    "name": "Specialized Fatboy SE",
+    "price": 15900000,
+    "stock": 16
+  },
+  "144": {
+    "id": 144,
+    "name": "Giant Yukon 2",
+    "price": 16200000,
+    "stock": 4
+  },
+  "145": {
+    "id": 145,
+    "name": "Giant Yukon 1",
+    "price": 19800000,
+    "stock": 11
+  },
+  "146": {
+    "id": 146,
+    "name": "Scott Big Jon",
+    "price": 17400000,
+    "stock": 18
+  },
+  "147": {
+    "id": 147,
+    "name": "Cube Nutrail",
+    "price": 18200000,
+    "stock": 6
+  },
+  "148": {
+    "id": 148,
+    "name": "Mongoose Argus Trail 26",
+    "price": 9400000,
+    "stock": 13
+  },
+  "149": {
+    "id": 149,
+    "name": "Mongoose Dolomite ALX",
+    "price": 6800000,
+    "stock": 20
+  },
+  "150": {
+    "id": 150,
+    "name": "Kona Wo Fat Bike",
+    "price": 15400000,
+    "stock": 8
+  },
+  "151": {
+    "id": 151,
+    "name": "Salsa Mukluk Deore 11",
+    "price": 18900000,
+    "stock": 15
+  },
+  "152": {
+    "id": 152,
+    "name": "Surly Ice Cream Truck",
+    "price": 22400000,
+    "stock": 3
+  },
+  "153": {
+    "id": 153,
+    "name": "Stels Navigator 680 MD",
+    "price": 5400000,
+    "stock": 10
+  },
+  "154": {
+    "id": 154,
+    "name": "Twitter Hunter Fat Carbon",
+    "price": 13600000,
+    "stock": 17
+  },
+  "155": {
+    "id": 155,
+    "name": "Trek 520 Grando Touring",
+    "price": 18500000,
+    "stock": 5
+  },
+  "156": {
+    "id": 156,
+    "name": "Trek 920 Adventure Touring",
+    "price": 22900000,
+    "stock": 12
+  },
+  "157": {
+    "id": 157,
+    "name": "Specialized AWOL Expert",
+    "price": 19800000,
+    "stock": 19
+  },
+  "158": {
+    "id": 158,
+    "name": "Giant ToughRoad SLR 1",
+    "price": 16400000,
+    "stock": 7
+  },
+  "159": {
+    "id": 159,
+    "name": "Giant ToughRoad SLR 2",
+    "price": 13900000,
+    "stock": 14
+  },
+  "160": {
+    "id": 160,
+    "name": "Kona Sutra Touring",
+    "price": 19200000,
+    "stock": 21
+  },
+  "161": {
+    "id": 161,
+    "name": "Kona Sutra LTD",
+    "price": 24500000,
+    "stock": 9
+  },
+  "162": {
+    "id": 162,
+    "name": "Surly Disc Trucker",
+    "price": 21800000,
+    "stock": 16
+  },
+  "163": {
+    "id": 163,
+    "name": "Surly Bridge Club 700c",
+    "price": 17600000,
+    "stock": 4
+  },
+  "164": {
+    "id": 164,
+    "name": "Cube Kathmandu Pro",
+    "price": 16800000,
+    "stock": 11
+  },
+  "165": {
+    "id": 165,
+    "name": "Cube Travel EXC",
+    "price": 15900000,
+    "stock": 18
+  },
+  "166": {
+    "id": 166,
+    "name": "Merida Crossway XT-Edition",
+    "price": 15200000,
+    "stock": 6
+  },
+  "167": {
+    "id": 167,
+    "name": "Scott Sub Tour eRIDE 10",
+    "price": 29500000,
+    "stock": 13
+  },
+  "168": {
+    "id": 168,
+    "name": "Fuji Touring Disc LTD",
+    "price": 14600000,
+    "stock": 20
+  }
+}

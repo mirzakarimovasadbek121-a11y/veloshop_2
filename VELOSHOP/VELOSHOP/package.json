@@ -1,0 +1,12 @@
+{
+  "name": "veloshop",
+  "version": "1.0.0",
+  "description": "VELOSHOP — Premium Bicycle E-Commerce Store with Vercel Serverless Telegram Bot Integration",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "npx serve ."
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}

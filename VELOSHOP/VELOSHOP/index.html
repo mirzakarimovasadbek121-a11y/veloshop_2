@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VELOSHOP — Premium Velosipedlar Internet-Do‘koni</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-bicycle"></i></span>
+        <span class="logo-text">VELO<span class="accent">SHOP</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active" data-i18n="nav_home">Bosh sahifa</a>
+        <a href="#catalog" class="nav-link" data-i18n="nav_bikes">Velosipedlar</a>
+        <a href="#categories" class="nav-link" data-i18n="nav_categories">Kategoriyalar</a>
+        <a href="#discounts" class="nav-link" data-i18n="nav_discounts">Chegirmalar</a>
+        <a href="#about" class="nav-link" data-i18n="nav_about">Biz haqimizda</a>
+        <a href="#contact" class="nav-link" data-i18n="nav_contact">Aloqa</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchToggleBtn" title="Qidirish" aria-label="Qidirish">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <select id="langSelect" class="lang-select" aria-label="Til tanlash">
+          <option value="uz">🇺🇿 O‘zbek</option>
+          <option value="en">🇬🇧 English</option>
+          <option value="ru">🇷🇺 Русский</option>
+        </select>
+
+        <button class="icon-btn" id="themeToggleBtn" title="Kun/Tun rejimi" aria-label="Tema">
+          <i class="fa-solid fa-sun" id="themeIcon"></i>
+        </button>
+
+        <button class="icon-btn cart-btn" id="cartToggleBtn" title="Savatcha" aria-label="Savatcha">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button class="btn btn-primary btn-sm" id="authOpenBtn" data-i18n="nav_register">Ro‘yxatdan o‘tish</button>
+
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menyu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- TEZKOR QIDIRUV PANELI -->
+    <div class="search-bar-dropdown" id="searchDropdown">
+      <div class="container search-dropdown-inner">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="topSearchInput" data-i18n-placeholder="search_placeholder" placeholder="Velosiped nomi yoki brendini yozing (masalan: Trek, Giant, BMX)..." />
+        <button class="btn btn-primary btn-sm" id="topSearchGoBtn" data-i18n="btn_search">Qidirish</button>
+        <button class="icon-btn" id="searchCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO CAROUSEL -->
+  <section class="hero-section" id="home">
+    <div class="carousel" id="heroCarousel">
+      <div class="carousel-track" id="carouselTrack">
+        <!-- Slide 1 -->
+        <div class="carousel-slide active">
+          <img src="https://images.unsplash.com/photo-1576435728678-68d0fbf94e91?auto=format&fit=crop&w=1600&q=80" alt="Mountain Bike" />
+          <div class="slide-overlay">
+            <div class="container slide-content">
+              <span class="badge-tag" data-i18n="hero_tag_1">YANGI 2026 KOLLEKSIYA</span>
+              <h1 data-i18n="hero_title_1">Tog‘ Cho‘qqilarini Zabt Eting</h1>
+              <p data-i18n="hero_desc_1">Trek, Specialized va Scott brendlarining eng so‘nggi karbon va alyuminiy MTB modellari 25% gacha chegirma bilan.</p>
+              <div class="slide-btns">
+                <a href="#catalog" class="btn btn-primary" data-i18n="btn_shop_now">Xarid qilish</a>
+                <a href="#discounts" class="btn btn-outline" data-i18n="btn_view_discounts">Chegirmalarni ko‘rish</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="carousel-slide">
+          <img src="https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?auto=format&fit=crop&w=1600&q=80" alt="Road Racing Bike" />
+          <div class="slide-overlay">
+            <div class="container slide-content">
+              <span class="badge-tag" data-i18n="hero_tag_2">PROFESSIONAL RACING</span>
+              <h1 data-i18n="hero_title_2">Maksimal Tezlik va Aerodinamika</h1>
+              <p data-i18n="hero_desc_2">Shimano Ultegra va Dura-Ace tizimlari bilan jihozlangan shosse va poyga velosipedlari.</p>
+              <div class="slide-btns">
+                <a href="#catalog" class="btn btn-primary" data-category-jump="Road Bike" data-i18n="btn_explore_road">Shosse modellari</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 3 -->
+        <div class="carousel-slide">
+          <img src="https://images.unsplash.com/photo-1571068316344-75bc76f77890?auto=format&fit=crop&w=1600&q=80" alt="Electric Bike" />
+          <div class="slide-overlay">
+            <div class="container slide-content">
+              <span class="badge-tag" data-i18n="hero_tag_3">E-BIKE TEXNOLOGIYASI</span>
+              <h1 data-i18n="hero_title_3">Kelajak Harakati — Elektr Velosipedlar</h1>
+              <p data-i18n="hero_desc_3">Bir quvvatlashda 120 km gacha masofa. Shahar va tog‘ yo‘llari uchun aqlli Bosch va Shimano motorli modellar.</p>
+              <div class="slide-btns">
+                <a href="#catalog" class="btn btn-primary" data-category-jump="Electric Bike" data-i18n="btn_explore_ebike">Elektr modellari</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-btn prev" id="carouselPrev" aria-label="Oldingi"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="carousel-btn next" id="carouselNext" aria-label="Keyingi"><i class="fa-solid fa-chevron-right"></i></button>
+      <div class="carousel-dots" id="carouselDots"></div>
+    </div>
+  </section>
+
+  <!-- STATISTIKA & AFZALLIKLAR -->
+  <section class="features-strip">
+    <div class="container features-grid">
+      <div class="feature-item">
+        <i class="fa-solid fa-bicycle"></i>
+        <div>
+          <h4>168+ Modellar</h4>
+          <p data-i18n="feat_1">12 ta yo‘nalish bo‘yicha original velosipedlar</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-truck-fast"></i>
+        <div>
+          <h4 data-i18n="feat_2_title">Tezkor Yetkazib Berish</h4>
+          <p data-i18n="feat_2">O‘zbekiston bo‘ylab 24 soat ichida bepul yetkazish</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-shield-halved"></i>
+        <div>
+          <h4 data-i18n="feat_3_title">2 Yil Rasmiy Kafolat</h4>
+          <p data-i18n="feat_3">Ramka va ehtiyot qismlar uchun kafolatli servis</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-wrench"></i>
+        <div>
+          <h4 data-i18n="feat_4_title">Bepul Texnik Ko‘rik</h4>
+          <p data-i18n="feat_4">Xariddan so‘ng dastlabki 6 oy bepul sozlash</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KATEGORIYALAR BO'LIMI -->
+  <section class="section" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-subtitle" data-i18n="cat_sub">YO‘NALISHLAR</span>
+          <h2 class="section-title" data-i18n="cat_title">Velosiped Kategoriyalari</h2>
+        </div>
+        <button class="btn btn-outline btn-sm" id="resetCatBtn" data-i18n="btn_all_cats">Barchasini ko‘rish</button>
+      </div>
+      <div class="categories-grid" id="categoriesGrid"></div>
+    </div>
+  </section>
+
+  <!-- ASOSIY KATALOG VA FILTER TIZIMI -->
+  <section class="section section-alt" id="catalog">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-subtitle" data-i18n="cat_catalog_sub">TO‘LIQ KATALOG</span>
+          <h2 class="section-title"><span data-i18n="cat_catalog_title">Barcha Velosipedlar</span> (<span id="totalFilteredCount">168</span>)</h2>
+        </div>
+      </div>
+
+      <!-- FILTER PANEL -->
+      <div class="filter-bar">
+        <div class="filter-group search-filter">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="catalogSearchInput" data-i18n-placeholder="filter_search_ph" placeholder="Model yoki brend bo‘yicha qidirish..." />
+        </div>
+
+        <div class="filter-group">
+          <select id="categoryFilter" aria-label="Kategoriya">
+            <option value="all" data-i18n="opt_all_categories">Barcha kategoriyalar</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <select id="brandFilter" aria-label="Brend">
+            <option value="all" data-i18n="opt_all_brands">Barcha brendlar</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <select id="sortFilter" aria-label="Saralash">
+            <option value="default" data-i18n="sort_default">Saralash: Standart</option>
+            <option value="price_asc" data-i18n="sort_price_asc">Eng arzonidan qimmatiga</option>
+            <option value="price_desc" data-i18n="sort_price_desc">Eng qimmatidan arzoniga</option>
+            <option value="bestseller" data-i18n="sort_bestseller">Eng ko‘p sotilganlar</option>
+            <option value="newest" data-i18n="sort_newest">Yangi mahsulotlar</option>
+            <option value="discount" data-i18n="sort_discount">Chegirmadagi mahsulotlar</option>
+          </select>
+        </div>
+
+        <button class="btn btn-outline btn-sm" id="clearFiltersBtn" data-i18n="btn_clear_filter">Tozalash</button>
+      </div>
+
+      <!-- TEZKOR FILTER TUGMALARI -->
+      <div class="quick-pills" id="quickPills">
+        <button class="pill active" data-quick="all" data-i18n="pill_all">Barchasi (168)</button>
+        <button class="pill" data-quick="bestseller" data-i18n="pill_bestseller">🔥 Eng ko‘p sotilgan</button>
+        <button class="pill" data-quick="newest" data-i18n="pill_new">✨ Yangi kelgan</button>
+        <button class="pill" data-quick="discount" data-i18n="pill_discount">🏷️ Chegirmadagilar</button>
+      </div>
+
+      <!-- MAHSULOTLAR GRID -->
+      <div class="products-grid" id="productsGrid"></div>
+
+      <!-- PAGINATION / KO'PROQ KO'RSATISH -->
+      <div class="pagination-wrapper" id="paginationWrapper">
+        <button class="btn btn-primary" id="loadMoreBtn" data-i18n="btn_load_more">Yana ko‘rsatish</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAXSUS CHEGIRMALAR BO'LIMI -->
+  <section class="section" id="discounts">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-subtitle" data-i18n="disc_sub">MAXSUS TAKLIFLAR</span>
+          <h2 class="section-title" data-i18n="disc_title">Haftaning Eng Katta Chegirmalari</h2>
+        </div>
+        <a href="#catalog" class="btn btn-outline btn-sm" id="viewAllDiscountsBtn" data-i18n="btn_all_discounts">Barcha chegirmalar</a>
+      </div>
+      <div class="products-grid" id="discountProductsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ENG KO'P SOTILADIGANLAR VA YANGI KELGANLAR -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-subtitle" data-i18n="best_sub">XARIDORLAR TANLOVI</span>
+          <h2 class="section-title" data-i18n="best_title">Eng Ko‘p Sotilgan Modellar</h2>
+        </div>
+      </div>
+      <div class="products-grid" id="bestsellerProductsGrid"></div>
+    </div>
+  </section>
+
+  <!-- MASHHUR BRENDLAR -->
+  <section class="section brands-section">
+    <div class="container">
+      <h3 class="brands-title" data-i18n="brands_title">Rasmiy Hamkor Brendlarimiz</h3>
+      <div class="brands-grid">
+        <div class="brand-card" data-brand="Trek">TREK</div>
+        <div class="brand-card" data-brand="Specialized">SPECIALIZED</div>
+        <div class="brand-card" data-brand="Giant">GIANT</div>
+        <div class="brand-card" data-brand="Scott">SCOTT</div>
+        <div class="brand-card" data-brand="Cannondale">CANNONDALE</div>
+        <div class="brand-card" data-brand="Merida">MERIDA</div>
+        <div class="brand-card" data-brand="Cube">CUBE</div>
+        <div class="brand-card" data-brand="Bianchi">BIANCHI</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BIZ HAQIMIZDA & YETKAZIB BERISH -->
+  <section class="section section-alt" id="about">
+    <div class="container about-grid">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?auto=format&fit=crop&w=1000&q=80" alt="VELOSHOP Showroom" />
+      </div>
+      <div class="about-content">
+        <span class="section-subtitle" data-i18n="about_sub">BIZ HAQIMIZDA</span>
+        <h2 class="section-title" data-i18n="about_title">O‘zbekistondagi Eng Yirik Premium Velosiped Markazi</h2>
+        <p data-i18n="about_p1">VELOSHOP 2018-yildan beri jahonning yetakchi velosiped ishlab chiqaruvchilarining rasmiy distribyutori sifatida faoliyat yuritib kelmoqda. Bizning katalogimizda havaskorlardan tortib professional sportchilargacha bo‘lgan barcha uchun 168 dan ortiq original modellar mavjud.</p>
+        <div class="delivery-box">
+          <h4><i class="fa-solid fa-truck"></i> <span data-i18n="deliv_title">Yetkazib berish va To‘lov shartlari</span></h4>
+          <ul>
+            <li data-i18n="deliv_1">Toshkent shahri bo‘ylab 3 soat ichida bepul yetkazib berish va yig‘ib berish.</li>
+            <li data-i18n="deliv_2">Barcha viloyatlarga 24–48 soat ichida maxsus xavfsiz qadoqda yetkazish.</li>
+            <li data-i18n="deliv_3">To‘lov turlari: Naqd, Uzcard, Humo, Visa/Mastercard hamda muddatli to‘lov.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MIJOZLAR FIKRLARI -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-subtitle" data-i18n="rev_sub">SHARHLAR</span>
+          <h2 class="section-title" data-i18n="rev_title">Mijozlarimiz Fikrlari</h2>
+        </div>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Trek Marlin 7 modelini buyurtma qildim. 2 soatda uyimgacha yetkazib, barcha tezliklarini sozlab berishdi. Sifati original!"</p>
+          <div class="reviewer">
+            <strong>Sardor Rahimov</strong>
+            <span>Toshkent</span>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Giant Revolt Gravel velosipedini oldim. Narxlari boshqa joylarga nisbatan ancha hamyonbop va kafolat taloni bilan berildi."</p>
+          <div class="reviewer">
+            <strong>Malika Karimova</strong>
+            <span>Samarqand</span>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"O‘g‘limga Cube Kid 240 modelini xarid qildik. Juda yengil alyuminiy ramka, bolalar uchun juda qulay ekan. Rahmat VELOSHOP!"</p>
+          <div class="reviewer">
+            <strong>Jasur Toshmatov</strong>
+            <span>Buxoro</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ BO'LIMI -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-subtitle">FAQ</span>
+          <h2 class="section-title" data-i18n="faq_title">Ko‘p Beriladigan Savollar</h2>
+        </div>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span data-i18n="faq_q1">Velosipedlar originalmi va kafolat beriladimi?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p data-i18n="faq_a1">Ha, barcha velosipedlar 100% original, seriya raqamiga ega va ramka uchun 2 yillik rasmiy kafolat bilan taqdim etiladi.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span data-i18n="faq_q2">Bo‘yimga mos ramka o‘lchamini qanday tanlayman?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p data-i18n="faq_a2">Buyurtma berganingizda operatorimiz siz bilan bog‘lanib, bo‘yingiz va vazningizga mos S, M, L yoki XL ramka o‘lchamini aniq tanlab beradi.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span data-i18n="faq_q3">Viloyatlarga yetkazib berish qancha vaqt oladi?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p data-i18n="faq_a3">O‘zbekistonning barcha viloyat markazlariga 24–48 soat ichida maxsus himoyalangan qutida yetkazib beriladi.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span data-i18n="faq_q4">Muddatli to‘lov (bo‘lib to‘lash) imkoniyati bormi?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p data-i18n="faq_a4">Ha, pasport va bank kartasi orqali 3 oydan 12 oygacha boshlang‘ich to‘lovsiz rasmiylashtirish mumkin.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER & ALOQA -->
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="#home" class="logo">
+          <span class="logo-icon"><i class="fa-solid fa-bicycle"></i></span>
+          <span class="logo-text">VELO<span class="accent">SHOP</span></span>
+        </a>
+        <p class="footer-desc" data-i18n="footer_desc">Professional va havaskor velosipedlarning O‘zbekistondagi rasmiy onlayn do‘koni.</p>
+        <div class="social-links">
+          <a href="https://t.me" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_links">Tezkor Havolalar</h4>
+        <ul>
+          <li><a href="#home" data-i18n="nav_home">Bosh sahifa</a></li>
+          <li><a href="#catalog" data-i18n="nav_bikes">Velosipedlar</a></li>
+          <li><a href="#categories" data-i18n="nav_categories">Kategoriyalar</a></li>
+          <li><a href="#discounts" data-i18n="nav_discounts">Chegirmalar</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_cats">Mashhur Turlar</h4>
+        <ul>
+          <li><a href="#catalog" data-category-jump="Mountain Bike">Mountain Bike</a></li>
+          <li><a href="#catalog" data-category-jump="Road Bike">Road Bike</a></li>
+          <li><a href="#catalog" data-category-jump="Electric Bike">Electric Bike</a></li>
+          <li><a href="#catalog" data-category-jump="BMX">BMX</a></li>
+          <li><a href="#catalog" data-category-jump="Gravel Bike">Gravel Bike</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_contact">Aloqa Ma'lumotlari</h4>
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-location-dot"></i> Toshkent sh., Amir Temur shoh ko‘chasi, 108</li>
+          <li><i class="fa-solid fa-phone"></i> <a href="tel:+998901234567">+998 (90) 123-45-67</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:info@veloshop.uz">info@veloshop.uz</a></li>
+          <li><i class="fa-solid fa-clock"></i> Har kuni: 09:00 – 21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 VELOSHOP. <span data-i18n="footer_rights">Barcha huquqlar himoyalangan.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SAVATCHA DRAWER (YON PANEL) -->
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Savatcha">
+    <div class="drawer-header">
+      <h3><i class="fa-solid fa-cart-shopping"></i> <span data-i18n="cart_title">Savatchangiz</span></h3>
+      <button class="icon-btn" id="cartCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer"></div>
+
+    <div class="drawer-footer">
+      <div class="cart-total-row">
+        <span data-i18n="cart_total">Jami summa:</span>
+        <strong id="cartTotalPrice">0 so‘m</strong>
+      </div>
+      <div class="cart-footer-btns">
+        <button class="btn btn-outline btn-sm" id="clearCartBtn" data-i18n="btn_clear_cart">Tozalash</button>
+        <button class="btn btn-primary" id="checkoutOpenBtn" data-i18n="btn_checkout">Buyurtma berish</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- BATAFSIL KO'RISH MODALI -->
+  <div class="modal-backdrop" id="productModalBackdrop">
+    <div class="modal product-modal" id="productModal">
+      <button class="modal-close" id="productModalClose"><i class="fa-solid fa-xmark"></i></button>
+      <div class="product-modal-body" id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- BUYURTMA RASMIYLASHTIRISH MODALI -->
+  <div class="modal-backdrop" id="orderModalBackdrop">
+    <div class="modal order-modal">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-bag-shopping"></i> <span data-i18n="order_modal_title">Buyurtmani Rasmiylashtirish</span></h3>
+        <button class="modal-close" id="orderModalClose"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form id="orderForm" class="modal-form">
+        <div class="form-group">
+          <label for="customerName" data-i18n="lbl_fullname">Ism va familiya *</label>
+          <input type="text" id="customerName" required placeholder="Masalan: Alisher Valiyev" />
+        </div>
+        <div class="form-group">
+          <label for="customerPhone" data-i18n="lbl_phone">Telefon raqami *</label>
+          <input type="tel" id="customerPhone" required placeholder="+998 90 123 45 67" />
+        </div>
+        <div class="form-group">
+          <label for="customerAddress" data-i18n="lbl_address">Yetkazib berish manzili *</label>
+          <input type="text" id="customerAddress" required placeholder="Shahar, tuman, ko‘cha va uy raqami" />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="orderProductSummary" data-i18n="lbl_product_name">Mahsulot(lar) nomi</label>
+            <input type="text" id="orderProductSummary" readonly />
+          </div>
+          <div class="form-group">
+            <label for="orderTotalQty" data-i18n="lbl_product_qty">Umumiy soni</label>
+            <input type="text" id="orderTotalQty" readonly />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="customerNote" data-i18n="lbl_note">Qo‘shimcha izoh</label>
+          <textarea id="customerNote" rows="3" placeholder="Bo‘yingiz, ramka o‘lchami yoki yetkazish vaqti bo‘yicha izoh..."></textarea>
+        </div>
+
+        <div class="order-summary-box">
+          <div id="orderItemsReview"></div>
+          <div class="order-grand-total">
+            <span data-i18n="cart_total">Jami summa:</span>
+            <strong id="orderModalTotal">0 so‘m</strong>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="submitOrderBtn">
+          <i class="fa-solid fa-paper-plane"></i> <span data-i18n="btn_confirm_order">Buyurtmani tasdiqlash</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- RO'YXATDAN O'TISH / KIRISH MODALI -->
+  <div class="modal-backdrop" id="authModalBackdrop">
+    <div class="modal auth-modal">
+      <div class="modal-header">
+        <div class="auth-tabs">
+          <button type="button" class="auth-tab active" data-auth-tab="register" data-i18n="tab_register">Ro‘yxatdan o‘tish</button>
+          <button type="button" class="auth-tab" data-auth-tab="login" data-i18n="tab_login">Kirish</button>
+        </div>
+        <button class="modal-close" id="authModalClose"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <!-- REGISTER FORM -->
+      <form id="registerForm" class="modal-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="regFirstName" data-i18n="lbl_fname">Ism *</label>
+            <input type="text" id="regFirstName" required />
+          </div>
+          <div class="form-group">
+            <label for="regLastName" data-i18n="lbl_lname">Familiya *</label>
+            <input type="text" id="regLastName" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="regPhone" data-i18n="lbl_phone">Telefon raqami *</label>
+          <input type="tel" id="regPhone" placeholder="+998 90 123 45 67" required />
+        </div>
+        <div class="form-group">
+          <label for="regEmail">Email *</label>
+          <input type="email" id="regEmail" placeholder="example@mail.com" required />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="regPassword" data-i18n="lbl_pass">Parol *</label>
+            <input type="password" id="regPassword" minlength="6" required />
+          </div>
+          <div class="form-group">
+            <label for="regConfirmPassword" data-i18n="lbl_pass_confirm">Parolni tasdiqlash *</label>
+            <input type="password" id="regConfirmPassword" minlength="6" required />
+          </div>
+        </div>
+        <p class="form-error" id="registerError"></p>
+        <button type="submit" class="btn btn-primary btn-block" data-i18n="btn_register_submit">Ro‘yxatdan o‘tish</button>
+      </form>
+
+      <!-- LOGIN FORM -->
+      <form id="loginForm" class="modal-form hidden">
+        <div class="form-group">
+          <label for="loginEmail">Email *</label>
+          <input type="email" id="loginEmail" required />
+        </div>
+        <div class="form-group">
+          <label for="loginPassword" data-i18n="lbl_pass">Parol *</label>
+          <input type="password" id="loginPassword" required />
+        </div>
+        <p class="form-error" id="loginError"></p>
+        <button type="submit" class="btn btn-primary btn-block" data-i18n="btn_login_submit">Tizimga kirish</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST BILDIRISHNOMA -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- SCRIPTS -->
+  <script src="js/products.js"></script>
+  <script src="js/language.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
